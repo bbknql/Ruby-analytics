@@ -35,3 +35,4 @@ pytest
 
 See [deployment guide](docs/deployment.md) for production setup.
 # Version: v1.0.0 - 2025-10-07
+# Patch 1759779605 - Resolves race condition in concurrent operations
