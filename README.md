@@ -35,3 +35,9 @@ pytest
 
 See [deployment guide](docs/deployment.md) for production setup.
 # Version: v1.0.0 - 2025-10-07
+
+## Changes - 2025-10-07
+
+- Adds support for multiple input formats
+- Minor bug fixes and improvements
+- Updated dependencies
